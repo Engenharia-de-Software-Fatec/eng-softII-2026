@@ -103,7 +103,7 @@ Desenvolver uma aplicação inteligente que aumente a produtividade de escritór
 
 * 📜 [Proposta](https://github.com/Engenharia-de-Software-Fatec/eng-softII-2026/blob/main/docs/produto/documento-proposta.md)
 
-* 💻 [Protótipo](https://contabilidade-agil.netlify.app/)
+* 💻 [Protótipo](https://contabilidade-agil.onrender.com/)
 
 * 🎥 [Vídeo](https://www.youtube.com/watch?v=UkTEEbcaf1g)
 
